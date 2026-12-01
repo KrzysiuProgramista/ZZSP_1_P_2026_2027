@@ -1,5 +1,5 @@
 import sys
-checkouts = [{"borrower": "Quandaledingle" ,"equipment":"laptop","returned": False},{"borrower": "Epstein" ,"equipment":"camera","returned": False}]
+checkouts = [{"borrower": "Michael" ,"equipment":"laptop","returned": False},{"borrower": "Dean" ,"equipment":"camera","returned": False}]
 equipment = ("laptop","camera","projector","tablet","other")
 print(
     "1 - Add checkout\n"
@@ -37,7 +37,7 @@ def mark_as_returned():
         checkouts[number_ask - 1]
         i["returned"] = True
     else:
-        print("spierbombiaj")
+        print("Invalid checkout number!")
 def show_equipment():   
     print(equipment)
 user_pick = 100000
@@ -89,4 +89,4 @@ while user_pick != 0:
     elif user_pick == 0:
         sys.exit(0)
     else:
-        print("spierbombiaj")
+        print("Invalid choice!")
