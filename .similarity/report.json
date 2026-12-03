@@ -1,8 +1,8 @@
 {
-  "generated": "5cb8f5c48de96abebd3234d232f5bbfe3709fce9",
+  "generated": "b59aec0a1528abd6bb69b1ac3549b908a63560ce",
   "minChars": 100,
   "threshold": 0.6,
-  "fileCount": 425,
+  "fileCount": 448,
   "pupilCount": 16,
   "skipped": [
     {
@@ -59,6 +59,11 @@
       "path": "GOSS_LEON/15_10_2026/countdown.py",
       "pupil": "GOSS_LEON",
       "chars": 96
+    },
+    {
+      "path": "JEDRZEJCZAK_ALEKSANDER/15_10_2026/countdown.py",
+      "pupil": "JEDRZEJCZAK_ALEKSANDER",
+      "chars": 86
     },
     {
       "path": "KEPINSKI_ADRIAN/15_10_2026/countdown.py",
@@ -226,6 +231,25 @@
     {
       "sameCommit": false,
       "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-12-03T22:17:04+01:00"
+      },
+      "earlier": {
+        "pupil": "CYGAN_PAWEL",
+        "path": "CYGAN_PAWEL/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-10-16T19:04:22+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 137
+    },
+    {
+      "sameCommit": false,
+      "later": {
         "pupil": "KEPINSKI_ADRIAN",
         "path": "KEPINSKI_ADRIAN/15_10_2026/pyramid.py",
         "assignment": "15_10_2026",
@@ -340,10 +364,48 @@
     {
       "sameCommit": false,
       "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/15_10_2026/collatz.py",
+        "assignment": "15_10_2026",
+        "added": "2026-12-03T22:18:38+01:00"
+      },
+      "earlier": {
+        "pupil": "CZERNIAK_SZYMON",
+        "path": "CZERNIAK_SZYMON/15_10_2026/collatz.py",
+        "assignment": "15_10_2026",
+        "added": "2026-10-18T16:13:15+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 155
+    },
+    {
+      "sameCommit": false,
+      "later": {
         "pupil": "FOKS_JAKUB",
         "path": "FOKS_JAKUB/15_10_2026/pyramid.py",
         "assignment": "15_10_2026",
         "added": "2026-10-18T22:26:38+02:00"
+      },
+      "earlier": {
+        "pupil": "CZERNIAK_SZYMON",
+        "path": "CZERNIAK_SZYMON/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-10-18T16:12:10+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 137
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-12-03T22:17:04+01:00"
       },
       "earlier": {
         "pupil": "CZERNIAK_SZYMON",
@@ -507,6 +569,25 @@
       "text": 1.0,
       "struct": 1.0,
       "chars": 175
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-12-03T22:17:04+01:00"
+      },
+      "earlier": {
+        "pupil": "FOKS_JAKUB",
+        "path": "FOKS_JAKUB/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-10-18T22:26:38+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 137
     },
     {
       "sameCommit": false,
@@ -682,6 +763,25 @@
     {
       "sameCommit": false,
       "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/01_10_2026/ticket_price.py",
+        "assignment": "01_10_2026",
+        "added": "2026-12-03T22:08:33+01:00"
+      },
+      "earlier": {
+        "pupil": "GABARA_KAROL",
+        "path": "GABARA_KAROL/01_10_2026/ticket_price.py",
+        "assignment": "01_10_2026",
+        "added": "2026-10-22T09:29:48+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 137
+    },
+    {
+      "sameCommit": false,
+      "later": {
         "pupil": "GABARA_KAROL",
         "path": "GABARA_KAROL/01_10_2026/ticket_price.py",
         "assignment": "01_10_2026",
@@ -778,6 +878,120 @@
       "sameCommit": false,
       "later": {
         "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/01_10_2026/ticket_price.py",
+        "assignment": "01_10_2026",
+        "added": "2026-12-03T22:08:33+01:00"
+      },
+      "earlier": {
+        "pupil": "SOLTYSIK_DOMINIK",
+        "path": "SOLTYSIK_DOMINIK/01_10_2026/ticket_price.py",
+        "assignment": "01_10_2026",
+        "added": "2026-10-01T09:55:58+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 137
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/08_10_2026/task_1.py",
+        "assignment": "08_10_2026",
+        "added": "2026-12-03T22:29:08+01:00"
+      },
+      "earlier": {
+        "pupil": "KEPINSKI_ADRIAN",
+        "path": "KEPINSKI_ADRIAN/08_10_2026/task_1.py",
+        "assignment": "08_10_2026",
+        "added": "2026-10-15T09:17:23+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 146
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/08_10_2026/task_2.py",
+        "assignment": "08_10_2026",
+        "added": "2026-12-03T22:29:53+01:00"
+      },
+      "earlier": {
+        "pupil": "KEPINSKI_ADRIAN",
+        "path": "KEPINSKI_ADRIAN/08_10_2026/task_2.py",
+        "assignment": "08_10_2026",
+        "added": "2026-10-15T09:17:23+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 176
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/08_10_2026/task_3.py",
+        "assignment": "08_10_2026",
+        "added": "2026-12-03T22:32:29+01:00"
+      },
+      "earlier": {
+        "pupil": "KEPINSKI_ADRIAN",
+        "path": "KEPINSKI_ADRIAN/08_10_2026/task_3.py",
+        "assignment": "08_10_2026",
+        "added": "2026-10-15T09:17:23+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 322
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/08_10_2026/task_4.py",
+        "assignment": "08_10_2026",
+        "added": "2026-12-03T22:33:11+01:00"
+      },
+      "earlier": {
+        "pupil": "KEPINSKI_ADRIAN",
+        "path": "KEPINSKI_ADRIAN/08_10_2026/task_4.py",
+        "assignment": "08_10_2026",
+        "added": "2026-10-15T09:17:23+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 380
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/08_10_2026/task_5.py",
+        "assignment": "08_10_2026",
+        "added": "2026-12-03T22:33:41+01:00"
+      },
+      "earlier": {
+        "pupil": "KEPINSKI_ADRIAN",
+        "path": "KEPINSKI_ADRIAN/08_10_2026/task_5.py",
+        "assignment": "08_10_2026",
+        "added": "2026-10-15T09:17:23+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 354
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
         "path": "JEDRZEJCZAK_ALEKSANDER/10_09_2026/password_check.py",
         "assignment": "10_09_2026",
         "added": "2026-09-20T08:04:16+02:00"
@@ -811,6 +1025,44 @@
       "text": 1.0,
       "struct": 1.0,
       "chars": 171
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-12-03T22:17:04+01:00"
+      },
+      "earlier": {
+        "pupil": "KEPINSKI_ADRIAN",
+        "path": "KEPINSKI_ADRIAN/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-10-21T19:26:50+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 137
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-12-03T22:17:04+01:00"
+      },
+      "earlier": {
+        "pupil": "LIALIUK_SERHII",
+        "path": "LIALIUK_SERHII/15_10_2026/pyramid.py",
+        "assignment": "15_10_2026",
+        "added": "2026-10-19T10:01:49+02:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 137
     },
     {
       "sameCommit": false,
@@ -925,6 +1177,44 @@
       "text": 1.0,
       "struct": 1.0,
       "chars": 133
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "WALUSIAK_SEBASTIAN",
+        "path": "WALUSIAK_SEBASTIAN/03_11_2026/ex_4.py",
+        "assignment": "03_11_2026",
+        "added": "2026-12-03T21:26:21+01:00"
+      },
+      "earlier": {
+        "pupil": "KMIEC_HUBERT",
+        "path": "KMIEC_HUBERT/03_12_2026/ex_4.py",
+        "assignment": "03_12_2026",
+        "added": "2026-12-03T17:28:56+01:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 255
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "WALUSIAK_SEBASTIAN",
+        "path": "WALUSIAK_SEBASTIAN/03_11_2026/ex_5.py",
+        "assignment": "03_11_2026",
+        "added": "2026-12-03T21:30:25+01:00"
+      },
+      "earlier": {
+        "pupil": "KMIEC_HUBERT",
+        "path": "KMIEC_HUBERT/03_12_2026/ex_5.py",
+        "assignment": "03_12_2026",
+        "added": "2026-12-03T17:28:56+01:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 484
     },
     {
       "sameCommit": false,
@@ -1058,6 +1348,25 @@
       "text": 0.9934,
       "struct": 1.0,
       "chars": 150
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "CZERNIAK_SZYMON",
+        "path": "CZERNIAK_SZYMON/03_12_2026/ex1.py",
+        "assignment": "03_12_2026",
+        "added": "2026-12-03T21:13:54+01:00"
+      },
+      "earlier": {
+        "pupil": "KEPINSKI_ADRIAN",
+        "path": "KEPINSKI_ADRIAN/3_12_2026/ex_1.py",
+        "assignment": "3_12_2026",
+        "added": "2026-12-03T09:14:37+01:00"
+      },
+      "jaccard": 0.8704,
+      "text": 0.9682,
+      "struct": 1.0,
+      "chars": 235
     },
     {
       "sameCommit": false,
@@ -1286,6 +1595,44 @@
       "text": 0.9408,
       "struct": 0.9786,
       "chars": 155
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/15_10_2026/collatz.py",
+        "assignment": "15_10_2026",
+        "added": "2026-12-03T22:18:38+01:00"
+      },
+      "earlier": {
+        "pupil": "WALUSIAK_SEBASTIAN",
+        "path": "WALUSIAK_SEBASTIAN/15_10_2026/collatz.py",
+        "assignment": "15_10_2026",
+        "added": "2026-10-21T20:42:42+02:00"
+      },
+      "jaccard": 0.7128,
+      "text": 0.9408,
+      "struct": 0.9786,
+      "chars": 155
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/01_10_2026/triangle.py",
+        "assignment": "01_10_2026",
+        "added": "2026-12-03T22:09:09+01:00"
+      },
+      "earlier": {
+        "pupil": "SWIATOSLAV_TOMIUK",
+        "path": "SWIATOSLAV_TOMIUK/01_10_2026/triangle.py",
+        "assignment": "01_10_2026",
+        "added": "2026-10-05T18:29:07+02:00"
+      },
+      "jaccard": 0.711,
+      "text": 0.9886,
+      "struct": 0.9761,
+      "chars": 261
     },
     {
       "sameCommit": false,
@@ -1519,6 +1866,25 @@
       "sameCommit": false,
       "later": {
         "pupil": "JEDRZEJCZAK_ALEKSANDER",
+        "path": "JEDRZEJCZAK_ALEKSANDER/01_10_2026/triangle.py",
+        "assignment": "01_10_2026",
+        "added": "2026-12-03T22:09:09+01:00"
+      },
+      "earlier": {
+        "pupil": "SOLTYSIK_DOMINIK",
+        "path": "SOLTYSIK_DOMINIK/01_10_2026/triangle.py",
+        "assignment": "01_10_2026",
+        "added": "2026-10-03T12:00:07+02:00"
+      },
+      "jaccard": 0.6497,
+      "text": 0.9923,
+      "struct": 0.999,
+      "chars": 261
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "JEDRZEJCZAK_ALEKSANDER",
         "path": "JEDRZEJCZAK_ALEKSANDER/17_09_2026/matrix.py",
         "assignment": "17_09_2026",
         "added": "2026-09-20T08:01:44+02:00"
@@ -1742,6 +2108,20 @@
     },
     {
       "pupils": [
+        "FOKS_JAKUB",
+        "JEDRZEJCZAK_ALEKSANDER"
+      ],
+      "paths": [
+        "FOKS_JAKUB/15_10_2026/collatz.py",
+        "JEDRZEJCZAK_ALEKSANDER/15_10_2026/collatz.py"
+      ],
+      "jaccard": 0.5743,
+      "text": 0.9716,
+      "struct": 0.977,
+      "chars": 155
+    },
+    {
+      "pupils": [
         "CZERNIAK_SZYMON",
         "SOLTYSIK_DOMINIK"
       ],
@@ -1851,20 +2231,6 @@
       "text": 0.9146,
       "struct": 0.9564,
       "chars": 162
-    },
-    {
-      "pupils": [
-        "SOLTYSIK_DOMINIK",
-        "WOJECH_ADAM"
-      ],
-      "paths": [
-        "SOLTYSIK_DOMINIK/01_10_2026/triangle.py",
-        "WOJECH_ADAM/01_10_2026/triangle.py"
-      ],
-      "jaccard": 0.5368,
-      "text": 0.9004,
-      "struct": 0.8791,
-      "chars": 261
     }
   ]
 }
