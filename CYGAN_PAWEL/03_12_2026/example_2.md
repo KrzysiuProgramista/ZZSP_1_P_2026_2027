@@ -1,0 +1,1 @@
+Program się wywalał przy rekordzie 737, bo tam było None, a do None nie da się dodać liczby. Dałem breakpoint z warunkiem i == 737 i od razu to było widać. Naprawiłem tak, że jak jest None, to pomija.
