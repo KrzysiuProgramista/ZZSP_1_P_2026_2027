@@ -1,0 +1,1 @@
+Jedna ujemna liczba zostawała, bo jak się usuwa z listy w pętli, to pętla przeskakuje następny element. A 105 się nie zmieniało, bo score = 100 zmienia tylko zmienną, a nie listę. Zrobiłem nową listę i do niej dodaję.
