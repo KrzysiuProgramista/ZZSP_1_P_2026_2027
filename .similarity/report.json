@@ -1,8 +1,8 @@
 {
-  "generated": "b59aec0a1528abd6bb69b1ac3549b908a63560ce",
+  "generated": "c5a22a701784a22a75f4f2cf2560b376a4623f32",
   "minChars": 100,
   "threshold": 0.6,
-  "fileCount": 448,
+  "fileCount": 453,
   "pupilCount": 16,
   "skipped": [
     {
@@ -152,6 +152,63 @@
     }
   ],
   "flagged": [
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "CYGAN_PAWEL",
+        "path": "CYGAN_PAWEL/03_12_2026/ex_3.py",
+        "assignment": "03_12_2026",
+        "added": "2026-12-07T20:29:35+01:00"
+      },
+      "earlier": {
+        "pupil": "WALUSIAK_SEBASTIAN",
+        "path": "WALUSIAK_SEBASTIAN/03_11_2026/ex_3.py",
+        "assignment": "03_11_2026",
+        "added": "2026-12-03T21:13:46+01:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 235
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "CYGAN_PAWEL",
+        "path": "CYGAN_PAWEL/03_12_2026/ex_4.py",
+        "assignment": "03_12_2026",
+        "added": "2026-12-07T20:56:28+01:00"
+      },
+      "earlier": {
+        "pupil": "KMIEC_HUBERT",
+        "path": "KMIEC_HUBERT/03_12_2026/ex_4.py",
+        "assignment": "03_12_2026",
+        "added": "2026-12-03T17:28:56+01:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 255
+    },
+    {
+      "sameCommit": false,
+      "later": {
+        "pupil": "CYGAN_PAWEL",
+        "path": "CYGAN_PAWEL/03_12_2026/ex_4.py",
+        "assignment": "03_12_2026",
+        "added": "2026-12-07T20:56:28+01:00"
+      },
+      "earlier": {
+        "pupil": "WALUSIAK_SEBASTIAN",
+        "path": "WALUSIAK_SEBASTIAN/03_11_2026/ex_4.py",
+        "assignment": "03_11_2026",
+        "added": "2026-12-03T21:26:21+01:00"
+      },
+      "jaccard": 1.0,
+      "text": 1.0,
+      "struct": 1.0,
+      "chars": 255
+    },
     {
       "sameCommit": false,
       "later": {
