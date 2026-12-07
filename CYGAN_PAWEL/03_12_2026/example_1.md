@@ -1,0 +1,1 @@
+Wychodziło (15, 11) zamiast (15, 12). W debuggerze było widać, że jak trafiało się nowe największe, to stare największe po prostu znikało, a powinno przejść na drugie miejsce. Dopisałem second = largest i jeszcze trochę poprawiłem, żeby dla [5, 5, 4] nie wychodziło (5, 5).
