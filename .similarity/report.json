@@ -1,8 +1,8 @@
 {
-  "generated": "e112131390c761f8b38fa9d13b8e9eb440f86fdb",
+  "generated": "0869c58c5e2a5c0eef6e6a7f22f21c648f368b41",
   "minChars": 100,
   "threshold": 0.6,
-  "fileCount": 455,
+  "fileCount": 462,
   "pupilCount": 16,
   "skipped": [
     {
@@ -1353,9 +1353,9 @@
       "sameCommit": false,
       "later": {
         "pupil": "MICHALAK_PIOTR",
-        "path": "MICHALAK_PIOTR/5_11_2026/rpg_character_manager/inventory.py",
-        "assignment": "5_11_2026",
-        "added": "2026-11-08T17:44:12+01:00"
+        "path": "MICHALAK_PIOTR/05_11_2026/rpg_character_manager/inventory.py",
+        "assignment": "05_11_2026",
+        "added": "2026-12-10T08:38:04+01:00"
       },
       "earlier": {
         "pupil": "CYGAN_PAWEL",
@@ -1372,9 +1372,9 @@
       "sameCommit": false,
       "later": {
         "pupil": "GOSS_LEON",
-        "path": "GOSS_LEON/5_11_2026/library.py",
-        "assignment": "5_11_2026",
-        "added": "2026-11-05T09:15:49+01:00"
+        "path": "GOSS_LEON/05_11_2026/library.py",
+        "assignment": "05_11_2026",
+        "added": "2026-12-10T08:38:04+01:00"
       },
       "earlier": {
         "pupil": "KEPINSKI_ADRIAN",
@@ -1409,16 +1409,16 @@
     {
       "sameCommit": false,
       "later": {
+        "pupil": "KEPINSKI_ADRIAN",
+        "path": "KEPINSKI_ADRIAN/03_12_2026/ex_1.py",
+        "assignment": "03_12_2026",
+        "added": "2026-12-10T08:38:04+01:00"
+      },
+      "earlier": {
         "pupil": "CZERNIAK_SZYMON",
         "path": "CZERNIAK_SZYMON/03_12_2026/ex1.py",
         "assignment": "03_12_2026",
         "added": "2026-12-03T21:13:54+01:00"
-      },
-      "earlier": {
-        "pupil": "KEPINSKI_ADRIAN",
-        "path": "KEPINSKI_ADRIAN/3_12_2026/ex_1.py",
-        "assignment": "3_12_2026",
-        "added": "2026-12-03T09:14:37+01:00"
       },
       "jaccard": 0.8704,
       "text": 0.9682,
@@ -1428,10 +1428,29 @@
     {
       "sameCommit": false,
       "later": {
+        "pupil": "CYGAN_PAWEL",
+        "path": "CYGAN_PAWEL/10_12_2026/1.py",
+        "assignment": "10_12_2026",
+        "added": "2026-12-10T09:05:56+01:00"
+      },
+      "earlier": {
+        "pupil": "GABARA_KAROL",
+        "path": "GABARA_KAROL/10_12_2026/1.py",
+        "assignment": "10_12_2026",
+        "added": "2026-12-10T08:00:03Z"
+      },
+      "jaccard": 0.8333,
+      "text": 0.965,
+      "struct": 0.9647,
+      "chars": 606
+    },
+    {
+      "sameCommit": false,
+      "later": {
         "pupil": "GOSS_LEON",
-        "path": "GOSS_LEON/5_11_2026/main2.py",
-        "assignment": "5_11_2026",
-        "added": "2026-11-05T16:04:06+01:00"
+        "path": "GOSS_LEON/05_11_2026/main2.py",
+        "assignment": "05_11_2026",
+        "added": "2026-12-10T08:38:04+01:00"
       },
       "earlier": {
         "pupil": "KEPINSKI_ADRIAN",
@@ -1599,16 +1618,16 @@
     {
       "sameCommit": false,
       "later": {
+        "pupil": "MICHALAK_PIOTR",
+        "path": "MICHALAK_PIOTR/05_11_2026/rpg_character_manager/inventory.py",
+        "assignment": "05_11_2026",
+        "added": "2026-12-10T08:38:04+01:00"
+      },
+      "earlier": {
         "pupil": "WALUSIAK_SEBASTIAN",
         "path": "WALUSIAK_SEBASTIAN/05_11_2026/inventory.py",
         "assignment": "05_11_2026",
         "added": "2026-11-08T20:15:31+01:00"
-      },
-      "earlier": {
-        "pupil": "MICHALAK_PIOTR",
-        "path": "MICHALAK_PIOTR/5_11_2026/rpg_character_manager/inventory.py",
-        "assignment": "5_11_2026",
-        "added": "2026-11-08T17:44:12+01:00"
       },
       "jaccard": 0.7494,
       "text": 0.9888,
@@ -1752,9 +1771,9 @@
       "sameCommit": false,
       "later": {
         "pupil": "GOSS_LEON",
-        "path": "GOSS_LEON/5_11_2026/library.py",
-        "assignment": "5_11_2026",
-        "added": "2026-11-05T09:15:49+01:00"
+        "path": "GOSS_LEON/05_11_2026/library.py",
+        "assignment": "05_11_2026",
+        "added": "2026-12-10T08:38:04+01:00"
       },
       "earlier": {
         "pupil": "LIALIUK_SERHII",
@@ -2212,7 +2231,7 @@
       ],
       "paths": [
         "CZERNIAK_SZYMON/RPG_Character_Menager/character.py",
-        "GOSS_LEON/5_11_2026/character.py"
+        "GOSS_LEON/05_11_2026/character.py"
       ],
       "jaccard": 0.5502,
       "text": 0.9353,
