@@ -1,0 +1,83 @@
+orders = []
+meal_types = ("sandwich", "salad", "soup", "hot meal", "other")
+
+def add_order(orders, meal_types):
+    """Add a new order"""
+    name = input("Enter customer name: ")
+
+    print("Available meal types:", meal_types)
+    meal = input("Enter the meal type: ")
+
+    if meal not in meal_types:
+        print("Wrong meal type. Setting it to other.")
+        meal = "other"
+
+    new_order = {
+        "customer": name,
+        "meal": meal,
+        "served": False
+    }
+
+    orders.append(new_order)
+    print("Order added successfully!")
+
+def show_orders(orders, show_served=False):
+    """Show orders"""
+
+    if not orders:
+        print("The order list is empty.")
+    else:
+        for i, order in enumerate(orders):
+            if show_served == False or order["served"] == True:
+                print(i + 1, "-", order["customer"], "|",
+                      order["meal"], "| served:", order["served"])
+
+def served_orders(orders):
+    """Mark an order as served"""
+
+    if not orders:
+        print("There are no orders.")
+    else:
+        show_orders(orders)
+
+        try:
+            number = int(input("Enter an order number: "))
+
+            if number > 0 and number <= len(orders):
+                orders[number - 1]["served"] = True
+                print("Order marked as served!")
+            else:
+                print("Invalid order number.")
+
+        except ValueError:
+            print("Please enter a valid number.")
+
+running = True
+
+while running:
+    print("\n1. Add a new order")
+    print("2. Display all orders")
+    print("3. Display served orders only")
+    print("4. Mark an order as served")
+    print("0. Exit")
+
+    choice = input("Choose an option: ")
+
+    if choice == "1":
+        add_order(orders, meal_types)
+
+    elif choice == "2":
+        show_orders(orders)
+
+    elif choice == "3":
+        show_orders(orders, True)
+
+    elif choice == "4":
+        served_orders(orders)
+
+    elif choice == "0":
+        running = False
+        print("Goodbye!")
+
+    else:
+        print("Invalid option.")
