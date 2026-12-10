@@ -9,7 +9,6 @@ Pupil folder: `WALUSIAK_SEBASTIAN`
 | your file | similarity | length |
 |---|---|---|
 | `WALUSIAK_SEBASTIAN/05_11_2026/inventory.py` | **75%** | 536 chars |
-| `WALUSIAK_SEBASTIAN/05_11_2026/inventory.py` | **75%** | 536 chars |
 
 Flagged because the overlap is at or above 60% on a substantial amount of code.
 

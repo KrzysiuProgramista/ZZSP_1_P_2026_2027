@@ -4,11 +4,11 @@ This file was written automatically by the `similarity` GitHub Action.
 It is **not** a decision or an accusation - it flags work for your
 teacher to look at, and your teacher decides what it means.
 
-Pupil folder: `CZERNIAK_SZYMON`
+Pupil folder: `KEPINSKI_ADRIAN`
 
 | your file | similarity | length |
 |---|---|---|
-| `CZERNIAK_SZYMON/03_12_2026/ex1.py` | **87%** | 236 chars |
+| `KEPINSKI_ADRIAN/03_12_2026/ex_1.py` | **87%** | 235 chars |
 
 Flagged because the overlap is at or above 60% on a substantial amount of code.
 
