@@ -1,8 +1,8 @@
 {
-  "generated": "7aa501d80128319281da3ae139b9cd228ea56f1c",
+  "generated": "d0b8c9868b20b514f38a49dd7707489cc99eb05b",
   "minChars": 100,
   "threshold": 0.6,
-  "fileCount": 471,
+  "fileCount": 476,
   "pupilCount": 16,
   "skipped": [
     {
@@ -2237,6 +2237,20 @@
     {
       "pupils": [
         "CYGAN_PAWEL",
+        "KMIEC_HUBERT"
+      ],
+      "paths": [
+        "CYGAN_PAWEL/10_12_2026/1.py",
+        "KMIEC_HUBERT/10_12_2026/Z1-4.py"
+      ],
+      "jaccard": 0.5706,
+      "text": 0.9527,
+      "struct": 0.9861,
+      "chars": 578
+    },
+    {
+      "pupils": [
+        "CYGAN_PAWEL",
         "FOKS_JAKUB"
       ],
       "paths": [
@@ -2326,20 +2340,6 @@
       "paths": [
         "CZERNIAK_SZYMON/22_10_2026/Mars_Rescue_Individual_Starter.py",
         "WOJECH_ADAM/22_10_2026/Mars_Rescue_Individual_Starter.py"
-      ],
-      "jaccard": 0.5386,
-      "text": 0.9567,
-      "struct": 0.8217,
-      "chars": 2512
-    },
-    {
-      "pupils": [
-        "GOSS_LEON",
-        "KMIEC_HUBERT"
-      ],
-      "paths": [
-        "GOSS_LEON/22_10_2026/Mars_Rescue_Individual_Starter.py",
-        "KMIEC_HUBERT/22_10_2026/Mars_Rescue_Individual_Starter.py"
       ],
       "jaccard": 0.5386,
       "text": 0.9567,
